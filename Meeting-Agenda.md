@@ -1,6 +1,7 @@
 # 2024-03-07
 
-* Discuss issues raised about scope
+* Denny present Wikidata
+* Review “Issues” and prioritize them
 
 # 2024-03-07
 
