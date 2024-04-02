@@ -1,3 +1,8 @@
+# 2024-04-02
+
+* Introductions
+* Go over the [discussion](https://github.com/unicode-org/inflection/discussions/26)
+
 # 2024-03-19
 
 * Denny present Wikidata
