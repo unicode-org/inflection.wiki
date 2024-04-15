@@ -1,3 +1,8 @@
+# 2024-04-16
+
+* Go over [PRs](https://github.com/unicode-org/inflection/pull/)
+* Go over next steps, e.g. how to do inflection.
+
 # 2024-04-02
 
 * Introductions
