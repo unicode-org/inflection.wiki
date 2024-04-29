@@ -1,3 +1,11 @@
+# 2024-04-30
+
+* Go over [PRs](https://github.com/unicode-org/inflection/pull/)
+* Three projects:
+  * Investigate pulling Wikidata (script)?
+  * Use FST model to work with dates in English (CLDR lexicon)
+  * Add a more complex example using Pynini (Serbian/Russian?)
+
 # 2024-04-16
 
 * Go over [PRs](https://github.com/unicode-org/inflection/pull/)
