@@ -1,10 +1,18 @@
 # 2024-04-30
 
 * Go over [PRs](https://github.com/unicode-org/inflection/pull/)
-* Three projects:
+* Some projects/questions:
+  * Expand the lexicon - form1: attr1, attr2; form2: attr1, attr3;...
   * Investigate pulling Wikidata (script)?
-  * Use FST model to work with dates in English (CLDR lexicon)
+  * Use FST model to work with dates in English (CLDR lexicon/dates)
   * Add a more complex example using Pynini (Serbian/Russian?)
+  * An interesting quote from the FST book
+
+"In our opinion, finite-state methods still play a central role in speech and language technologies and are not going away any time soon. At Google, the OpenFst and OpenGrm libraries remain absolutely essential for latency-sensitive applications like voice search, automated captions in YouTube, and the Google Assistant. Many Google engineers and linguists working on speech and language processing specialize in WFST algorithms or grammar development.
+
+While we cannot speak to practices elsewhere in the tech industry, Pusateri et al. (2017) reports that the Apple’s Siri assistant uses finite-state grammars—hybridized with a neural network for inverse normalization, i.e., to convert ASR transcripts to a human-readable form. The powerful Kaldi speech recognition toolkit—widely used by academic researchers uses a WFST decoder, implemented with OpenFst.
+
+Other technologies - including modern neural networks — have begun to encroach on the state of the art for speech technologies, and may ultimately render WFSTs obsolete, but such technologies still struggle to compete on latency, particularly for embedded platforms (e.g., mobile devices) lacking the specialized hardware needed to support large neural networks."
 
 # 2024-04-16
 
