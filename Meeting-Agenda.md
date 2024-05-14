@@ -1,3 +1,14 @@
+# 2024-05-14
+
+* Getting month data from Wikidata (thanks Denny)
+  * Lexemes https://w.wiki/A4ya
+  * Forms https://w.wiki/A4yg
+  * Labels https://w.wiki/A4yq
+* Serbian rules PR to showcase more complex rules
+* Rule generation using data
+* Multiple results from API - some words can inflect in many ways depending on context (can be done with FSTs with weights), but higher level logic needs to decide which one to use
+
+
 # 2024-04-30
 
 * Go over [PRs](https://github.com/unicode-org/inflection/pull/)
