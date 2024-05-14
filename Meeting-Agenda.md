@@ -5,7 +5,7 @@
   * Forms https://w.wiki/A4yg
   * Labels https://w.wiki/A4yq
 * Serbian rules PR to showcase more complex rules
-* Rule generation using data
+* Rule generation using examples
 * Multiple results from API - some words can inflect in many ways depending on context (can be done with FSTs with weights), but higher level logic needs to decide which one to use
 
 
