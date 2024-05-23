@@ -1,3 +1,11 @@
+# 2024-05-28
+
+* George sent an email about Apple inflection code open-sourcing
+* Further discussion about FST & ML (LSTMs)
+  * There is a [open source library](https://github.com/google-research/google-research/tree/master/pair_ngram) for FST training
+  * LSTM approach with >90% accuracy, [code](https://github.com/CUNY-CL/yoyodyne) & [video/paper](https://aclanthology.org/2024.eacl-long.40/)
+* Potential contributors from academia (no solid news here)
+
 # 2024-05-14
 
 * Getting month data from Wikidata (thanks Denny)
