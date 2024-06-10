@@ -1,3 +1,23 @@
+# 2024-06-11
+
+Covering Apple contribution (from George's email). These are the main parts of the wrapper.
+
+* https://developer.apple.com/documentation/foundation/inflectionrule
+* https://developer.apple.com/documentation/foundation/morphology
+* https://developer.apple.com/documentation/foundation/termofaddress
+* https://developer.apple.com/documentation/foundation/inflectionconcept
+* https://developer.apple.com/documentation/foundation/morphology/pronoun
+
+Here are previous presentations that involve this wrapper code.
+
+* [UTW Automatic Grammar Agreement in Message Formatting](https://www.youtube.com/watch?v=C2e7hYIkqoM)
+* [WWDC23: Unlock the power of grammatical agreement | Apple](https://www.youtube.com/watch?v=soqXEv58uSc)
+
+If Kyle joins we can discuss:
+* Dictionary & Rules & ML approach
+* Check if there's a way to attract NLP students to help scale
+
+
 # 2024-05-28
 
 * George sent an email about Apple inflection code open-sourcing
