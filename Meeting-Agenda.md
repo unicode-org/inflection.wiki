@@ -1,3 +1,6 @@
+# 2024-07-09 CANCELED
+Many OOOs, no agenda, see email
+
 # 2024-06-25
 
 Covering Apple contribution (from George's email). These are the main parts of the wrapper.
