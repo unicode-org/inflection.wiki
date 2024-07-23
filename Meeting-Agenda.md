@@ -1,3 +1,6 @@
+# 2024-07-23 CANCELED
+Many OOOs, no agenda, see email
+
 # 2024-07-09 CANCELED
 Many OOOs, no agenda, see email
 
