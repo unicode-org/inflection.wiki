@@ -1,3 +1,15 @@
+# 2024-08-05
+Short agenda after the break
+
+* Status of Apple code contribution
+* UTW presentation (anybody wants to co-present?)
+
+Nebojša submitted a short abstract to the Unicode organizers:
+
+"Noun inflection is an unsolved problem in message formatting/UI and affects 1.7B users from Slavic, Arabic, Hebrew, Indic and other languages. Most companies deploy UI work arounds that don't sound native or lose personalization available to English users.
+
+I would like to evangelize the new Unicode WG effort and attract contributors, both engineers and linguists to help us scale to as many languages as possible."
+
 # 2024-07-23 CANCELED
 Many OOOs, no agenda, see email
 
