@@ -1,4 +1,4 @@
-# 2024-08-05
+# 2024-08-06
 Short agenda after the break
 
 * Status of Apple code contribution
