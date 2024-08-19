@@ -1,3 +1,7 @@
+# 2024-08-20
+* Status of Apple code contribution
+* UTW presentation (discuss abstract, what we want to cover)
+
 # 2024-08-06
 Short agenda after the break
 
