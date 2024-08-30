@@ -1,3 +1,6 @@
+# 2024-09-02
+Canceled due to Labor Day in USA, no agenda
+
 # 2024-08-20
 * Status of Apple code contribution
 * UTW presentation (discuss abstract, what we want to cover)
