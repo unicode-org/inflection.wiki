@@ -1,3 +1,7 @@
+# 2024-09-17
+* Discuss state of Apple code contribution
+* Discuss UTW participation (talk was accepted for 40min session
+
 # 2024-09-02
 Canceled due to Labor Day in USA, no agenda
 
