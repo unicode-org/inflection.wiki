@@ -1,3 +1,7 @@
+# 2024-10-01
+* Status of Apple code contribution
+* Please add your name, position etc to the contributor [slide](https://docs.google.com/presentation/d/1KDL8SlJPFekOFTkhmj2jEJN4QCg41n7TAzsu-f4OO5k/edit#slide=id.g28ad64fdccf_0_5) (slide 16)
+
 # 2024-09-17
 * Discuss state of Apple code contribution
 * Discuss UTW participation (talk was accepted for 40min session
