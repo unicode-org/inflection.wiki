@@ -1,3 +1,8 @@
+# 2024-10-15
+* Status of Apple code contribution
+* Finalizing UTW [presentation](https://docs.google.com/presentation/d/1KDL8SlJPFekOFTkhmj2jEJN4QCg41n7TAzsu-f4OO5k/edit)
+* Gaming localization [use case](https://docs.lingoona.com/grammar/examples/)
+
 # 2024-10-01
 * Status of Apple code contribution
 * Please add your name, position etc to the contributor [slide](https://docs.google.com/presentation/d/1KDL8SlJPFekOFTkhmj2jEJN4QCg41n7TAzsu-f4OO5k/edit#slide=id.g28ad64fdccf_0_5) (slide 16)
