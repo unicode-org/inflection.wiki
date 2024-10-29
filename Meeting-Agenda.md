@@ -1,3 +1,7 @@
+# 2024-10-29
+* Status of Apple code contribution - one more approval
+* The presentation went well
+
 # 2024-10-15
 * Status of Apple code contribution
 * Finalizing UTW [presentation](https://docs.google.com/presentation/d/1KDL8SlJPFekOFTkhmj2jEJN4QCg41n7TAzsu-f4OO5k/edit)
