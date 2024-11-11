@@ -1,5 +1,6 @@
 # 2024-11-12
 * Go over the [Apple PR](https://github.com/unicode-org/inflection/pull/35)
+* Discuss license
 
 # 2024-10-29
 * Status of Apple code contribution - one more approval
