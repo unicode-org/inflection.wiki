@@ -1,3 +1,6 @@
+# 2024-11-26
+CANCELED due to Thanksgiving week in the USA.
+
 # 2024-11-12
 * Go over the [Apple PR](https://github.com/unicode-org/inflection/pull/35)
 * Discuss license
