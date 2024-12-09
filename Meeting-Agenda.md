@@ -1,3 +1,27 @@
+# 2024-12-10
+From George:
+
+Some topics for the next meeting will likely include the following:
+
+* Merge the pull request? Who?
+* Generating lexical data from Wikidata.  Status?
+* Getting someone else to compile the code besides George by following the instructions in the readme.
+* What is the minimum set of OSes and compilers to be supported for the initial release. Support anything beyond macOS and Linux with the clang compiler for now?
+* Do we keep the CoreFoundation dependency in the C API? If not, the following topics will have to be discussed.
+* How should informative error message in exceptions be conveyed?  Use UErrorCode instead and lose the diagnostic information?
+* How should a locale be specified? const char *?
+* How should a string be specified? const char16_t * with length parameter? The code currently requires C11 as a minimum.
+* How should an array or a map of objects be represented?  This is a less trivial of a mapping, but it’s doable.
+* Who should make this change?
+* Should the project name be renamed?  If so, the following topics will have to be discussed.
+* Who is making the change?
+* The C API will likely have to change the prefix, if it’s not starting with an m.
+* Lots of directories and C++ namespace will have to change too.
+* Who should write instructions for adding a new language?  Should it be George with someone else actually adding a language?  When should that be attempted?
+* How should documentation be released?  How about doxygen?  What minimum version of doxygen should be supported?  Any other documentation?
+* If someone wants to make a breaking API change or grammatical structure change due to a poor decision, before the initial release would be a good time to discuss such topics.  I already made the important modifications for this area.
+* Target date for official release.
+
 # 2024-11-26
 CANCELED due to Thanksgiving week in the USA.
 
