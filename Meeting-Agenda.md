@@ -1,3 +1,17 @@
+# 2025-01-07
+Happy New Year!
+
+* Go over [Ubuntu build](https://github.com/unicode-org/inflection/issues/38)
+  * it may require changes to README on how to set up ICU
+* Go over open pull request(s)
+  * [How-to](https://github.com/unicode-org/inflection/pull/41) needs approval
+  * [Adding sr-RS](https://github.com/unicode-org/inflection/pull/40) can now be worked on as the build works/tests run
+* Progress on topics from last meeting
+ * Generating lexical data from Wikidata - "Danny to generate data from Wikidata"
+ * CoreFoundation depenency removal (timeline?) - "GR to file an issue around removal so we can discuss"
+ * Renaming decision waits till Mark is back
+ * "RG: Doxygen may have issues with licensing, we’ll need to check"
+
 # 2024-12-10
 From George:
 
