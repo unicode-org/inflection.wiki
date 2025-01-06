@@ -5,12 +5,12 @@ Happy New Year!
   * it may require changes to README on how to set up ICU
 * Go over open pull request(s)
   * [How-to](https://github.com/unicode-org/inflection/pull/41) needs approval
-  * [Adding sr-RS](https://github.com/unicode-org/inflection/pull/40) can now be worked on as the build works/tests run
+  * [Adding sr-RS](https://github.com/unicode-org/inflection/pull/40) can now be worked on as the build works/tests run. Need help with dictionary/lexicon to proceed.
 * Progress on topics from last meeting
   * Generating lexical data from Wikidata - "Danny to generate data from Wikidata"
   * CoreFoundation depenency removal (timeline?)
     * [Remove the Core Foundation dependency in Morphuntion](https://github.com/unicode-org/inflection/issues/36)
-  * Renaming decision waits till Mark is back
+  * Renaming decision waits till Mark is back (he said he will attend)
   * "RG: Doxygen may have issues with licensing, we’ll need to check"
 
 # 2024-12-10
