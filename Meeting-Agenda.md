@@ -7,11 +7,11 @@ Happy New Year!
   * [How-to](https://github.com/unicode-org/inflection/pull/41) needs approval
   * [Adding sr-RS](https://github.com/unicode-org/inflection/pull/40) can now be worked on as the build works/tests run
 * Progress on topics from last meeting
-* Generating lexical data from Wikidata - "Danny to generate data from Wikidata"
-* CoreFoundation depenency removal (timeline?)
-  * [Remove the Core Foundation dependency in Morphuntion](https://github.com/unicode-org/inflection/issues/36)
-* Renaming decision waits till Mark is back
-* "RG: Doxygen may have issues with licensing, we’ll need to check"
+  * Generating lexical data from Wikidata - "Danny to generate data from Wikidata"
+  * CoreFoundation depenency removal (timeline?)
+    * [Remove the Core Foundation dependency in Morphuntion](https://github.com/unicode-org/inflection/issues/36)
+  * Renaming decision waits till Mark is back
+  * "RG: Doxygen may have issues with licensing, we’ll need to check"
 
 # 2024-12-10
 From George:
