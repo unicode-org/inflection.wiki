@@ -2,6 +2,8 @@
 
 * Dependency on CoreFoundation was removed which also fixed the Ubuntu problems.
 * Comment on [Wikidata Java PR](https://github.com/unicode-org/inflection/compare/main...grhoten:inflection:main)
+* Update on CI
+* Steps for release (should start an issue about that)
 * Go over issues marked as ["discuss"](https://github.com/unicode-org/inflection/labels/discuss)
 
 # 2025-01-07
