@@ -4,6 +4,8 @@
 * Supporting data upload to Wikidata - we need to make it simple
    * How do we review the results after the bulk upload?
 * Started discussion about use of AI for lexicon generation.
+* Created 3 milestones, 0.1, 1.0, Post 1.0. Use them with issues.
+* Go over issues marked as ["discuss"](https://github.com/unicode-org/inflection/labels/discuss)
 
 # 2025-01-21
 
