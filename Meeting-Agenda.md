@@ -1,3 +1,10 @@
+# 2025-02-04
+
+* Some lexicons are large, 30+MB. Should we use GitHub's LFS?
+* Supporting data upload to Wikidata - we need to make it simple
+   * How do we review the results after the bulk upload?
+* Started discussion about use of AI for lexicon generation.
+
 # 2025-01-21
 
 * Dependency on CoreFoundation was removed which also fixed the Ubuntu problems.
