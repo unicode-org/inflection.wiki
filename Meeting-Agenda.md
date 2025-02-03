@@ -1,6 +1,7 @@
 # 2025-02-04
 
 * Some lexicons are large, 30+MB. Should we use GitHub's LFS?
+* Basic CI is set up, works for Linux build and relies on system ICU (74)
 * Supporting data upload to Wikidata - we need to make it simple
    * How do we review the results after the bulk upload?
 * Started discussion about use of AI for lexicon generation.
