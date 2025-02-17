@@ -1,3 +1,13 @@
+# 2025-02-18
+
+* Created Wikidata [upload tool](https://github.com/unicode-org/inflection/blob/main/data/tools/wikidata_upload.py) (based on Denny's script)
+* CI optimized, thanks George for the pointer, to use multicore build (2x speedup)
+* Supporting data upload to Wikidata - we need to make it simple
+   * How do we review the results after the bulk upload?
+* How to handle adjectives (align case, number and gender so one can have 3 genders)
+   * Keep them together as forms? Split them up by gender into 3 lexemes?
+* Go over issues marked as ["discuss"](https://github.com/unicode-org/inflection/labels/discuss)
+
 # 2025-02-04
 
 * Some lexicons are large, 30+MB. Should we use GitHub's LFS?
