@@ -6,7 +6,7 @@
    * How do we review the results after the bulk upload?
 * How to handle adjectives (align case, number and gender so one can have 3 genders)
    * Keep them together as forms? Split them up by gender into 3 lexemes?
-   * [Bruno] better to avoid. We should follow the [Mask definition](https://github.com/google/lexical-masks/tree/master/masks) (see explaination [here](https://www.wikidata.org/wiki/Wikidata:Lexical_Masks)
+   * [Bruno] better to avoid. We should follow the [Mask definition](https://github.com/google/lexical-masks/tree/master/masks) (see explaination [here](https://www.wikidata.org/wiki/Wikidata:Lexical_Masks))
 * Go over issues marked as ["discuss"](https://github.com/unicode-org/inflection/labels/discuss)
 
 # 2025-02-04
