@@ -6,6 +6,7 @@
    * How do we review the results after the bulk upload?
 * How to handle adjectives (align case, number and gender so one can have 3 genders)
    * Keep them together as forms? Split them up by gender into 3 lexemes?
+   * [Bruno] better to avoid. We should follow the [Mask definition](https://github.com/google/lexical-masks/tree/master/masks) (see explaination [here](https://www.wikidata.org/wiki/Wikidata:Lexical_Masks)
 * Go over issues marked as ["discuss"](https://github.com/unicode-org/inflection/labels/discuss)
 
 # 2025-02-04
@@ -186,14 +187,14 @@ If Kyle joins we can discuss:
 
 "In our opinion, finite-state methods still play a central role in speech and language technologies and are not going away any time soon. At Google, the OpenFst and OpenGrm libraries remain absolutely essential for latency-sensitive applications like voice search, automated captions in YouTube, and the Google Assistant. Many Google engineers and linguists working on speech and language processing specialize in WFST algorithms or grammar development.
 
-While we cannot speak to practices elsewhere in the tech industry, Pusateri et al. (2017) reports that the Apple’s Siri assistant uses finite-state grammars—hybridized with a neural network for inverse normalization, i.e., to convert ASR transcripts to a human-readable form. The powerful Kaldi speech recognition toolkit—widely used by academic researchers uses a WFST decoder, implemented with OpenFst.
+While we cannot speak to practices elsewhere in the tech industry, Pusateri et al. (2017) reports that the Apple’s Siri assistant uses finite-state grammars—hybridized with a neural network for inverse normalization, i‧e., to convert ASR transcripts to a human-readable form. The powerful Kaldi speech recognition toolkit—widely used by academic researchers uses a WFST decoder, implemented with OpenFst.
 
-Other technologies - including modern neural networks — have begun to encroach on the state of the art for speech technologies, and may ultimately render WFSTs obsolete, but such technologies still struggle to compete on latency, particularly for embedded platforms (e.g., mobile devices) lacking the specialized hardware needed to support large neural networks."
+Other technologies - including modern neural networks — have begun to encroach on the state of the art for speech technologies, and may ultimately render WFSTs obsolete, but such technologies still struggle to compete on latency, particularly for embedded platforms (e‧g., mobile devices) lacking the specialized hardware needed to support large neural networks."
 
 # 2024-04-16
 
 * Go over [PRs](https://github.com/unicode-org/inflection/pull/)
-* Go over next steps, e.g. how to do inflection.
+* Go over next steps, e‧g. how to do inflection.
 
 # 2024-04-02
 
@@ -208,7 +209,7 @@ Other technologies - including modern neural networks — have begun to encroach
 # 2024-03-07
 
 * Introduce members
-* Discuss operations, e.g. meeting cadence/duration
+* Discuss operations, e‧g. meeting cadence/duration
 * Discuss goals and non-goals
 * Go over issues
 * Discuss repository structure
