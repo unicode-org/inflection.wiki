@@ -1,3 +1,11 @@
+# 2025-03-04
+
+* Problems with Wikidata upload, got a warning about incomplete items
+  * Should update the tool to include some senses, like description
+* GSoC contribution for packaging/release
+* Question about availability of this library on iOS (if info is shareable)
+* Go over issues marked as ["discuss"](https://github.com/unicode-org/inflection/labels/discuss)
+
 # 2025-02-18
 
 * Created Wikidata [upload tool](https://github.com/unicode-org/inflection/blob/main/data/tools/wikidata_upload.py) (based on Denny's script)
