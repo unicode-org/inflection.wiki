@@ -4,6 +4,15 @@
   * Should update the tool to include some senses, like description
 * GSoC contribution for packaging/release
 * Question about availability of this library on iOS (if info is shareable)
+* Talk about language progress.
+  * Danish and English are done.
+  * Spanish is close to done.
+  * Norwegian is not wrong.
+  * Italian is 1 word away from being done.
+  * Portuguese, Swedish, Dutch and Russian have improved, but need more work.
+  * French and Turkish may need a lot of customization beyond the scope of Wikidata. How much should we allow?
+  * German may be blocked by some conflicting opinions on how Wikidata lexemes should be structured regarding occupations and physical gender.
+  * Arabic, Hebrew, and Hindi need a lot of effort.
 * Go over issues marked as ["discuss"](https://github.com/unicode-org/inflection/labels/discuss)
 
 # 2025-02-18
