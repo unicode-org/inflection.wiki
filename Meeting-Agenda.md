@@ -1,3 +1,13 @@
+# 2025-03-18
+
+* Helping GSoC and other volunteers
+  * MacOS CI added by future GSoC, some improvements to Ubuntu
+* Denny may be around for this meeting:
+  * Help with Wikidata submissions for German
+  * What is the minimum set of Senses for a new lexeme? (description? or also a link?)
+* Prioritize new languages, or steer volunteers to contribute to Wikidata for languages of interest to them?
+* Go over issues marked as ["discuss"](https://github.com/unicode-org/inflection/labels/discuss)
+
 # 2025-03-04
 
 * Problems with Wikidata upload, got a warning about incomplete items
