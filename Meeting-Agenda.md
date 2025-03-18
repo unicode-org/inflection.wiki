@@ -1,5 +1,6 @@
 # 2025-03-18
 
+* Update from Wikidata meeting on Monday
 * Helping GSoC and other volunteers
   * MacOS CI added by future GSoC, some improvements to Ubuntu
 * Denny may be around for this meeting:
