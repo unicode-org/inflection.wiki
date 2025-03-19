@@ -9,14 +9,14 @@ List is derived from [CLDR database](https://www.unicode.org/cldr/charts/47/supp
 |en|Latn|English| ✅ Transitioned to Wikidata
 |zh|Hans|Chinese (Simplified, Mandarin)|✅ No work necessary
 |es|Latn|Spanish|✅ Transitioned to Wikidata
-|fr|Latn|French|Test failures
+|fr|Latn|French|🚧 Blocked by [#98](https://github.com/unicode-org/inflection/issues/98)
 |pt|Latn|Portuguese|Test failures
 |hi|Deva|Hindi|Test failures
 |ar|Arab|Arabic (Modern Standard)|Test failures
 |ru|Cyrl|Russian|Test failures
-|de|Latn|German|Test failures
+|de|Latn|German|🚧 Blocked by [#98](https://github.com/unicode-org/inflection/issues/98)
 |ja|Jpan|Japanese|✅ No work necessary
-|it|Latn|Italian|Test failures
+|it|Latn|Italian|🚧 Blocked by [#98](https://github.com/unicode-org/inflection/issues/98)
 |id|Latn|Indonesian|✅ No work necessary
 |vi|Latn|Vietnamese|✅ No work necessary
 |pl|Latn|Polish|
