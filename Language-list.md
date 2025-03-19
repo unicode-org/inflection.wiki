@@ -19,20 +19,20 @@ List is derived from [CLDR database](https://www.unicode.org/cldr/charts/47/supp
 |it|Latn|Italian|🚧 Blocked by [#98](https://github.com/unicode-org/inflection/issues/98)
 |id|Latn|Indonesian|✅ No work necessary
 |vi|Latn|Vietnamese|✅ No work necessary
-|pl|Latn|Polish|
+|pl|Latn|Polish|⚠️ [>1000 lexemes](https://ordia.toolforge.org/language/Q809)<br/>❌ Missing support
 |ko|Kore|Korean|Test failures
 |tr|Latn|Turkish|Test failures
 |nl|Latn|Dutch|Test failures
 |zh|Hant|Chinese (Traditional, Mandarin)|✅ No work necessary
 |sv|Latn|Swedish|Test failures
-|ro|Latn|Romanian|
-|bn|Beng|Bangla (Bengali)|
+|ro|Latn|Romanian|❌ [<1000 lexemes](https://ordia.toolforge.org/language/Q7913)<br/>❌ Missing support
+|bn|Beng|Bangla (Bengali)|❌ [<1000 lexemes](https://ordia.toolforge.org/language/Q48726740)<br/>❌ Missing support
 |th|Thai|Thai|✅ No work necessary
-|cs|Latn|Czech|
-|hu|Latn|Hungarian|
+|cs|Latn|Czech|✅ [>10000 lexemes](https://ordia.toolforge.org/language/Q9056)<br/>❌ Missing support
+|hu|Latn|Hungarian|❌ [<1000 lexemes](https://ordia.toolforge.org/language/Q9067)<br/>❌ Missing support
 |no|Latn|Norwegian (Bokmål)|Test failures
-|el|Grek|Greek|
-|fi|Latn|Finnish|
+|el|Grek|Greek|✅ [>10000 lexemes](https://ordia.toolforge.org/language/Q36510)<br/>❌ Missing support
+|fi|Latn|Finnish|⚠️ [>1000 lexemes](https://ordia.toolforge.org/language/Q1412)<br/>❌ Missing support
 |da|Latn|Danish|✅ Transitioned to Wikidata
 |sk|Latn|Slovak|
 |uk|Cyrl|Ukrainian|
