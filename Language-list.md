@@ -57,7 +57,7 @@ List is derived from [CLDR database](https://www.unicode.org/cldr/charts/47/supp
 |is|Latn|Icelandic|
 |kn|Knda|Kannada|
 |ml|Mlym|Malayalam|
-|sr|Cyrl|Serbian (Cyrillic)|
+|sr|Cyrl|Serbian (Cyrillic)|Test failures
 |pa|Guru|Punjabi|
 |or|Orya|Odia|
 |my|Mymr|Burmese (Myanmar)|
