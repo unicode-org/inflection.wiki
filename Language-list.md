@@ -9,19 +9,19 @@ List is derived from [CLDR database](https://www.unicode.org/cldr/charts/47/supp
 |en|Latn|English| ✅ Transitioned to Wikidata
 |zh|Hans|Chinese (Simplified, Mandarin)|✅ No work necessary
 |es|Latn|Spanish|✅ Transitioned to Wikidata
-|fr|Latn|French|🚧 Blocked by [#98](https://github.com/unicode-org/inflection/issues/98)
+|fr|Latn|French|🚧 Blocked by [#98](https://github.com/unicode-org/inflection/issues/98)<br/>🚜 41 test failures with version 20250319
 |pt|Latn|Portuguese|🚜 3 test failures with version 20250319
 |hi|Deva|Hindi|🚜 6 test failures with version 20250319
 |ar|Arab|Arabic (Modern Standard)|🚜 86 test failures with version 20250319
 |ru|Cyrl|Russian|🚜 13 test failures with version 20250319
-|de|Latn|German|🚧 Blocked by [#98](https://github.com/unicode-org/inflection/issues/98)
+|de|Latn|German|🚧 Blocked by [#98](https://github.com/unicode-org/inflection/issues/98)<br/>🚜 91 test failures with version 20250319
 |ja|Jpan|Japanese|✅ No work necessary
-|it|Latn|Italian|🚧 Blocked by [#98](https://github.com/unicode-org/inflection/issues/98)
+|it|Latn|Italian|🚧 Blocked by [#98](https://github.com/unicode-org/inflection/issues/98)<br/>🚜 7 test failures with version 20250319
 |id|Latn|Indonesian|✅ No work necessary
 |vi|Latn|Vietnamese|✅ No work necessary
 |pl|Latn|Polish|⚠️ [>1000 lexemes](https://ordia.toolforge.org/language/Q809)<br/>❌ Missing support
-|ko|Kore|Korean|🚜 Wikidata is mergeable
-|tr|Latn|Turkish|🚜 Needs to derive sound properties
+|ko|Kore|Korean|🚜 Wikidata is mergeable<br/>🚜 Needs to derive sound properties
+|tr|Latn|Turkish|🚜 Wikidata is mergeable<br/>🚜 Needs to derive sound properties
 |nl|Latn|Dutch|🚜 103 test failures with version 20250319
 |zh|Hant|Chinese (Traditional, Mandarin)|✅ No work necessary
 |sv|Latn|Swedish|🚜 6 test failures with version 20250319
