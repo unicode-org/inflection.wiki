@@ -5,35 +5,35 @@ Our end goal is to cover all the languages, but if you are looking for a priorit
 List is derived from [CLDR database](https://www.unicode.org/cldr/charts/47/supplemental/locale_coverage.html) and refers to languages marked as modern in column "Target level".
 
 |Code|Script code|Description|Status
-| :-----|:-----------------:|:-------------:|:-------------:|
-|en|Latn|English|Transitioned to Wikidata
-|zh|Hans|Chinese (Simplified, Mandarin)|No work necessary
-|es|Latn|Spanish|Transitioned to Wikidata
+| :-----:|:-----------------:|:-------------:|:-------------:|
+|en|Latn|English| ✅ Transitioned to Wikidata
+|zh|Hans|Chinese (Simplified, Mandarin)|✅ No work necessary
+|es|Latn|Spanish|✅ Transitioned to Wikidata
 |fr|Latn|French|Test failures
 |pt|Latn|Portuguese|Test failures
 |hi|Deva|Hindi|Test failures
 |ar|Arab|Arabic (Modern Standard)|Test failures
 |ru|Cyrl|Russian|Test failures
 |de|Latn|German|Test failures
-|ja|Jpan|Japanese|No work necessary
+|ja|Jpan|Japanese|✅ No work necessary
 |it|Latn|Italian|Test failures
-|id|Latn|Indonesian|No work necessary
-|vi|Latn|Vietnamese|No work necessary
+|id|Latn|Indonesian|✅ No work necessary
+|vi|Latn|Vietnamese|✅ No work necessary
 |pl|Latn|Polish|
 |ko|Kore|Korean|Test failures
 |tr|Latn|Turkish|Test failures
 |nl|Latn|Dutch|Test failures
-|zh|Hant|Chinese (Traditional, Mandarin)|No work necessary
+|zh|Hant|Chinese (Traditional, Mandarin)|✅ No work necessary
 |sv|Latn|Swedish|Test failures
 |ro|Latn|Romanian|
 |bn|Beng|Bangla (Bengali)|
-|th|Thai|Thai|No work necessary
+|th|Thai|Thai|✅ No work necessary
 |cs|Latn|Czech|
 |hu|Latn|Hungarian|
 |no|Latn|Norwegian (Bokmål)|Test failures
 |el|Grek|Greek|
 |fi|Latn|Finnish|
-|da|Latn|Danish|Transitioned to Wikidata
+|da|Latn|Danish|✅ Transitioned to Wikidata
 |sk|Latn|Slovak|
 |uk|Cyrl|Ukrainian|
 |bg|Cyrl|Bulgarian|
@@ -41,7 +41,7 @@ List is derived from [CLDR database](https://www.unicode.org/cldr/charts/47/supp
 |iw|Hebr|Hebrew|
 |lt|Latn|Lithuanian|
 |sl|Latn|Slovenian|
-|ms|Latn|Malay|No work necessary
+|ms|Latn|Malay|✅ No work necessary
 |ca|Latn|Catalan|
 |kk|Cyrl|Kazakh|
 |fa|Arab|Persian|
@@ -57,7 +57,7 @@ List is derived from [CLDR database](https://www.unicode.org/cldr/charts/47/supp
 |is|Latn|Icelandic|
 |kn|Knda|Kannada|
 |ml|Mlym|Malayalam|
-|sr|Cyrl|Serbian (Cyrillic)|Test failures
+|sr|Cyrl|Serbian (Cyrillic)|🚜 Adding to Wikidata
 |pa|Guru|Punjabi|
 |or|Orya|Odia|
 |my|Mymr|Burmese (Myanmar)|
@@ -72,4 +72,3 @@ List is derived from [CLDR database](https://www.unicode.org/cldr/charts/47/supp
 |ka|Geor|Georgian|
 |ne|Deva|Nepali|
 |sq|Latn|Albanian|
-
