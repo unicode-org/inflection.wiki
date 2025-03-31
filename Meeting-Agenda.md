@@ -1,3 +1,14 @@
+# 2025-03-31
+
+* Status update for [Inflection-37](https://github.com/unicode-org/inflection/issues/37) Support word decompounding for inflecting words
+  * Large contribution incoming at some point (larger than initial commit)
+* Status update for [switching languages to Wikidata](https://github.com/unicode-org/inflection/wiki/Language-list)
+  * Help?
+  * Progress made so far
+  * Some more templating/importing tools for Wikidata
+  * Potential Wikidata donation of 4 Indic languages (and question of how to add them to WD)
+* Status update for Google Summer of Code project proposals
+
 # 2025-03-18
 
 * Update from Wikidata meeting on Monday
