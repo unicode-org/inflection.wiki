@@ -1,4 +1,4 @@
-# 2025-03-31
+# 2025-04-01
 
 * Status update for [Inflection-37](https://github.com/unicode-org/inflection/issues/37) Support word decompounding for inflecting words
   * Large contribution incoming at some point (larger than initial commit)
