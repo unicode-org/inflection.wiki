@@ -13,7 +13,7 @@ List is derived from [CLDR database](https://www.unicode.org/cldr/charts/47/supp
 |pt|Latn|Portuguese|🚜 1 test failure with version 20250326
 |hi|Deva|Hindi|🚜 6 test failures with version 20250326
 |ar|Arab|Arabic (Modern Standard)|🚜 74 test failures with version 20250326
-|ru|Cyrl|Russian|🚜 10 test failures with version 20250326
+|ru|Cyrl|Russian|🚜 5 test failures with version 20250326
 |de|Latn|German|🚧 Blocked by [#98](https://github.com/unicode-org/inflection/issues/98)<br/>🚜 91 test failures with version 20250326
 |ja|Jpan|Japanese|✅ No work necessary
 |it|Latn|Italian|🚧 Blocked by [#98](https://github.com/unicode-org/inflection/issues/98)<br/>🚜 7 test failures with version 20250326
