@@ -22,7 +22,7 @@ List is derived from [CLDR database](https://www.unicode.org/cldr/charts/47/supp
 |pl|Latn|Polish|⚠️ [>1000 lexemes](https://ordia.toolforge.org/language/Q809)<br/>❌ Missing support
 |ko|Kore|Korean|🚜 Wikidata is mergeable<br/>🚜 Needs to derive sound properties
 |tr|Latn|Turkish|🚜 Wikidata is mergeable<br/>🚜 Needs to derive sound properties
-|nl|Latn|Dutch|🚜 25 test failures with version 20250326
+|nl|Latn|Dutch|🚜 16 test failures with version 20250402
 |zh|Hant|Chinese (Traditional, Mandarin)|✅ No work necessary
 |sv|Latn|Swedish|🚜 0 test failures with version 20250326 with a 1 line code change.
 |ro|Latn|Romanian|❌ [<1000 lexemes](https://ordia.toolforge.org/language/Q7913)<br/>❌ Missing support
