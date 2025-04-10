@@ -1,3 +1,9 @@
+# 2025-04-15
+
+* Update on decompounding contribution
+* Unicode Technology Workshop 2025 presentation, call for presenters is open
+* MF2.0 discussion (if Addison is present)
+
 # 2025-04-01
 
 * Status update for [Inflection-37](https://github.com/unicode-org/inflection/issues/37) Support word decompounding for inflecting words
