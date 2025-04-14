@@ -1,6 +1,7 @@
 # 2025-04-15
 
-* Update on decompounding contribution
+* CI is disabled on pull requests due to LFS issues. Both CLDR and Inflection filled tickets with GitHub.
+* Update on decompounding contribution (approved by nciric)
 * Unicode Technology Workshop 2025 presentation, call for presenters is open
 * MF2.0 discussion (if Addison is present)
 
