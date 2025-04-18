@@ -24,7 +24,7 @@ List is derived from [CLDR database](https://www.unicode.org/cldr/charts/47/supp
 |tr|Latn|Turkish|🚜 Wikidata is mergeable<br/>🚜 Needs to derive sound properties
 |nl|Latn|Dutch|🚜 10 test failures with version 20250416
 |zh|Hant|Chinese (Traditional, Mandarin)|✅ No work necessary
-|sv|Latn|Swedish|🚜 Transitioned to Wikidata, but git LFS overuse from the ICU project are causing quota issues.
+|sv|Latn|Swedish|🚜 Transitioned to Wikidata, but git LFS overuse from the ICU project is causing quota issues.
 |ro|Latn|Romanian|❌ [<1000 lexemes](https://ordia.toolforge.org/language/Q7913)<br/>❌ Missing support
 |bn|Beng|Bangla (Bengali)|❌ [<1000 lexemes](https://ordia.toolforge.org/language/Q48726740)<br/>❌ Missing support
 |th|Thai|Thai|✅ No work necessary
