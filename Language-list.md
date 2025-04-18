@@ -14,7 +14,7 @@ List is derived from [CLDR database](https://www.unicode.org/cldr/charts/47/supp
 |hi|Deva|Hindi|🚜 6 test failures with version 20250416
 |ar|Arab|Arabic (Modern Standard)|🚜 170 test failures with version 20250416
 |ru|Cyrl|Russian|🚜 4 test failures with version 20250416
-|de|Latn|German|40 test failures with version 20250416
+|de|Latn|German|🚜 40 test failures with version 20250416
 |ja|Jpan|Japanese|✅ No work necessary
 |it|Latn|Italian|🚜 7 test failures with version 20250416
 |id|Latn|Indonesian|✅ No work necessary
