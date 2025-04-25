@@ -16,7 +16,7 @@ List is derived from [CLDR database](https://www.unicode.org/cldr/charts/47/supp
 |ru|Cyrl|Russian|🚜 4 test failures with version 20250416
 |de|Latn|German|🚜 40 test failures with version 20250416
 |ja|Jpan|Japanese|✅ No work necessary
-|it|Latn|Italian|🚜 7 test failures with version 20250416
+|it|Latn|Italian|🚜 0 test failures with version 20250423<br/>Some code changes are required.
 |id|Latn|Indonesian|✅ No work necessary
 |vi|Latn|Vietnamese|✅ No work necessary
 |pl|Latn|Polish|⚠️ [>1000 lexemes](https://ordia.toolforge.org/language/Q809)<br/>❌ Missing support
