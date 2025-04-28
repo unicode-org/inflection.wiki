@@ -1,5 +1,10 @@
 # 2025-04-15
 
+* Waiting for LFS budget to reset for CIs
+* Discuss code/tests with George
+
+# 2025-04-15
+
 * CI is disabled on pull requests due to LFS issues. Both CLDR and Inflection filled tickets with GitHub.
 * Update on decompounding contribution (approved by nciric)
 * Unicode Technology Workshop 2025 presentation, call for presenters is open
