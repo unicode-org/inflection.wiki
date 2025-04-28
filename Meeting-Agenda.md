@@ -2,6 +2,7 @@
 
 * Waiting for LFS budget to reset for CIs
 * Discuss code/tests with George
+* GSoC status
 
 # 2025-04-15
 
