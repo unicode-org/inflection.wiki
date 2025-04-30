@@ -9,12 +9,12 @@ List is derived from [CLDR database](https://www.unicode.org/cldr/charts/47/supp
 |en|Latn|English| ✅ Transitioned to Wikidata
 |zh|Hans|Chinese (Simplified, Mandarin)|✅ No work necessary
 |es|Latn|Spanish|✅ Transitioned to Wikidata
-|fr|Latn|French|🚜 9 test failures with version 20250416
+|fr|Latn|French|🚜 5 test failures with version 20250430
 |pt|Latn|Portuguese|🚜 1 test failure with version 20250416
-|hi|Deva|Hindi|🚜 6 test failures with version 20250416
-|ar|Arab|Arabic (Modern Standard)|🚜 170 test failures with version 20250416
-|ru|Cyrl|Russian|🚜 4 test failures with version 20250416
-|de|Latn|German|🚜 40 test failures with version 20250416
+|hi|Deva|Hindi|🚜 3 test failures with version 20250430
+|ar|Arab|Arabic (Modern Standard)|🚜 170 test failures with version 20250430
+|ru|Cyrl|Russian|🚜 1 test failures with version 20250430
+|de|Latn|German|🚜 31 test failures with version 20250430
 |ja|Jpan|Japanese|✅ No work necessary
 |it|Latn|Italian|🚜 0 test failures with version 20250423<br/>Some code changes are required.
 |id|Latn|Indonesian|✅ No work necessary
@@ -22,7 +22,7 @@ List is derived from [CLDR database](https://www.unicode.org/cldr/charts/47/supp
 |pl|Latn|Polish|⚠️ [>1000 lexemes](https://ordia.toolforge.org/language/Q809)<br/>❌ Missing support
 |ko|Kore|Korean|🚜 Wikidata is mergeable<br/>🚜 Needs to derive sound properties
 |tr|Latn|Turkish|🚜 Wikidata is mergeable<br/>🚜 Needs to derive sound properties
-|nl|Latn|Dutch|🚜 8 test failures with version 20250423
+|nl|Latn|Dutch|🚜 5 test failures with version 20250430
 |zh|Hant|Chinese (Traditional, Mandarin)|✅ No work necessary
 |sv|Latn|Swedish|🚜 Transitioned to Wikidata, but git LFS overuse from the ICU project is causing quota issues.
 |ro|Latn|Romanian|❌ [<1000 lexemes](https://ordia.toolforge.org/language/Q7913)<br/>❌ Missing support
@@ -38,7 +38,7 @@ List is derived from [CLDR database](https://www.unicode.org/cldr/charts/47/supp
 |uk|Cyrl|Ukrainian|✅ [>10000 lexemes](https://ordia.toolforge.org/language/Q8798)<br/>❌ Missing support
 |bg|Cyrl|Bulgarian|❌ [<1000 lexemes](https://ordia.toolforge.org/language/Q7918)<br/>❌ Missing support
 |hr|Latn|Croatian|❌ [<1000 lexemes](https://ordia.toolforge.org/language/Q6654)<br/>❌ Missing support
-|iw|Hebr|Hebrew|🚜 11 test failure with version 20250416
+|iw|Hebr|Hebrew|🚜 7 test failure with version 20250430
 |lt|Latn|Lithuanian|❌ [<1000 lexemes](https://ordia.toolforge.org/language/Q9083)<br/>❌ Missing support
 |sl|Latn|Slovenian|❌ [<1000 lexemes](https://ordia.toolforge.org/language/Q9063)<br/>❌ Missing support
 |ms|Latn|Malay|✅ No work necessary
