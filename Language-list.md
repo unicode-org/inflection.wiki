@@ -57,7 +57,7 @@ List is derived from [CLDR database](https://www.unicode.org/cldr/charts/47/supp
 |is|Latn|Icelandic|❌ [<1000 lexemes](https://ordia.toolforge.org/language/Q294)<br/>❌ Missing support
 |kn|Knda|Kannada|❌ [<1000 lexemes](https://ordia.toolforge.org/language/Q33673)<br/>❌ Missing support
 |ml|Mlym|Malayalam|✅ [>10000 lexemes](https://ordia.toolforge.org/language/Q36236)<br/>❌ Missing support
-|sr|Cyrl|Serbian (Cyrillic)|🚜 Adding to Wikidata
+|sr|Cyrl|Serbian (Cyrillic)|✅ Transitioned to Wikidata (<1000 lexemes)
 |pa|Guru|Punjabi|⚠️ [>1000 lexemes](https://ordia.toolforge.org/language/Q58635)<br/>❌ Missing support
 |or|Orya|Odia|❌ [<1000 lexemes](https://ordia.toolforge.org/language/Q33810)<br/>❌ Missing support
 |my|Mymr|Burmese (Myanmar)|❌ [<1000 lexemes](https://ordia.toolforge.org/language/Q9228)<br/>❌ Missing support
