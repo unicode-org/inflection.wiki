@@ -11,7 +11,7 @@ List is derived from [CLDR database](https://www.unicode.org/cldr/charts/47/supp
 |es|Latn|Spanish|✅ Transitioned to Wikidata
 |fr|Latn|French|🚜 5 test failures with version 20250430
 |pt|Latn|Portuguese|🚜 0 test failures with version 20250430<br/>Some code changes are required.
-|hi|Deva|Hindi|🚜 3 test failures with version 20250430
+|hi|Deva|Hindi|🚜 0 test failures with version 20250430<br/>Some code changes are required.
 |ar|Arab|Arabic (Modern Standard)|🚜 170 test failures with version 20250430
 |ru|Cyrl|Russian|🚜 1 test failures with version 20250430
 |de|Latn|German|🚜 31 test failures with version 20250430
