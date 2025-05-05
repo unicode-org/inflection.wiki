@@ -20,8 +20,8 @@ List is derived from [CLDR database](https://www.unicode.org/cldr/charts/47/supp
 |id|Latn|Indonesian|✅ No work necessary
 |vi|Latn|Vietnamese|✅ No work necessary
 |pl|Latn|Polish|⚠️ [>1000 lexemes](https://ordia.toolforge.org/language/Q809)<br/>❌ Missing support
-|ko|Kore|Korean|🚜 Wikidata is mergeable<br/>🚜 Needs to derive sound properties
-|tr|Latn|Turkish|🚜 Wikidata is mergeable<br/>🚜 Needs to derive sound properties
+|ko|Kore|Korean|🚜 Wikidata is mergeable<br/>🚜 [Needs to derive sound properties](https://github.com/unicode-org/inflection/issues/113)
+|tr|Latn|Turkish|🚜 Wikidata is mergeable<br/>🚜 [Needs to derive sound properties](https://github.com/unicode-org/inflection/issues/113)
 |nl|Latn|Dutch|🚜 5 test failures with version 20250430
 |zh|Hant|Chinese (Traditional, Mandarin)|✅ No work necessary
 |sv|Latn|Swedish|✅ Transitioned to Wikidata
