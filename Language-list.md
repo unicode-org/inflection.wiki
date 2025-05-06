@@ -9,7 +9,7 @@ List is derived from [CLDR database](https://www.unicode.org/cldr/charts/47/supp
 |en|Latn|English| ✅ Transitioned to Wikidata
 |zh|Hans|Chinese (Simplified, Mandarin)|✅ No work necessary
 |es|Latn|Spanish|✅ Transitioned to Wikidata
-|fr|Latn|French|🚜 5 test failures with version 20250430
+|fr|Latn|French|🚜 0 test failures with version 20250430<br/>Some code changes are required.
 |pt|Latn|Portuguese|🚜 0 test failures with version 20250430<br/>Some code changes are required.
 |hi|Deva|Hindi|🚜 0 test failures with version 20250430<br/>Some code changes are required.
 |ar|Arab|Arabic (Modern Standard)|🚜 170 test failures with version 20250430
