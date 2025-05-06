@@ -5,7 +5,7 @@
 * GSoC status
 * Wikidata integration progress update
 
-# 2025-04-15
+# 2025-04-29
 
 * Waiting for LFS budget to reset for CIs
 * Discuss code/tests with George
