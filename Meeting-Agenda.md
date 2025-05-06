@@ -1,3 +1,10 @@
+# 2025-05-13
+
+* git LFS status
+* Message Format scope inclusion, timing, and location
+* GSoC status
+* Wikidata integration progress update
+
 # 2025-04-15
 
 * Waiting for LFS budget to reset for CIs
