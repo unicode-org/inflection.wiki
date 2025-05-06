@@ -4,6 +4,7 @@
 * Message Format scope inclusion, timing, and location
 * GSoC status
 * Wikidata integration progress update
+* Discuss feasibility of https://github.com/unicode-org/inflection/issues/112
 
 # 2025-04-29
 
