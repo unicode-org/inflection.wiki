@@ -30,7 +30,7 @@ List is derived from [CLDR database](https://www.unicode.org/cldr/charts/47/supp
 |th|Thai|Thai|✅ No work necessary
 |cs|Latn|Czech|✅ [>10000 lexemes](https://ordia.toolforge.org/language/Q9056)<br/>❌ Missing support
 |hu|Latn|Hungarian|❌ [<1000 lexemes](https://ordia.toolforge.org/language/Q9067)<br/>❌ Missing support
-|no|Latn|Norwegian (Bokmål)|🚜 4 test failures with version 20250416
+|no|Latn|Norwegian (Bokmål)|🚜 0 test failures with version 20250507<br/>Some code changes are required.
 |el|Grek|Greek|✅ [>10000 lexemes](https://ordia.toolforge.org/language/Q36510)<br/>❌ Missing support
 |fi|Latn|Finnish|⚠️ [>1000 lexemes](https://ordia.toolforge.org/language/Q1412)<br/>❌ Missing support
 |da|Latn|Danish|✅ Transitioned to Wikidata
