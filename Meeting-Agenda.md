@@ -1,8 +1,9 @@
 # 2025-05-13
 
-* git LFS status
-* Message Format scope inclusion, timing, and location
+* git LFS status (ICU discussion, what can we do on our end)
 * GSoC status
+* 0.1 release readiness
+* Message Format scope inclusion, timing, and location
 * Wikidata integration progress update
 * Discuss feasibility of https://github.com/unicode-org/inflection/issues/112
 
