@@ -22,7 +22,7 @@ List is derived from [CLDR database](https://www.unicode.org/cldr/charts/47/supp
 |pl|Latn|Polish|⚠️ [>1000 lexemes](https://ordia.toolforge.org/language/Q809)<br/>❌ Missing support
 |ko|Kore|Korean|🚜 Wikidata is mergeable<br/>🚜 [Needs to derive sound properties](https://github.com/unicode-org/inflection/issues/113)
 |tr|Latn|Turkish|🚜 Wikidata is mergeable<br/>🚜 [Needs to derive sound properties](https://github.com/unicode-org/inflection/issues/113)
-|nl|Latn|Dutch|🚜 5 test failures with version 20250430
+|nl|Latn|Dutch|🚜 0 test failures with version 20250514<br/>Some code changes are required.
 |zh|Hant|Chinese (Traditional, Mandarin)|✅ No work necessary
 |sv|Latn|Swedish|✅ Transitioned to Wikidata
 |ro|Latn|Romanian|❌ [<1000 lexemes](https://ordia.toolforge.org/language/Q7913)<br/>❌ Missing support
