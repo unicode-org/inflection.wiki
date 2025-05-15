@@ -38,7 +38,7 @@ List is derived from [CLDR database](https://www.unicode.org/cldr/charts/47/supp
 |uk|Cyrl|Ukrainian|✅ [>10000 lexemes](https://ordia.toolforge.org/language/Q8798)<br/>❌ Missing support
 |bg|Cyrl|Bulgarian|❌ [<1000 lexemes](https://ordia.toolforge.org/language/Q7918)<br/>❌ Missing support
 |hr|Latn|Croatian|❌ [<1000 lexemes](https://ordia.toolforge.org/language/Q6654)<br/>❌ Missing support
-|iw|Hebr|Hebrew|🚜 5 test failure with version 20250514
+|iw|Hebr|Hebrew|🚜 5 test failures with version 20250514
 |lt|Latn|Lithuanian|❌ [<1000 lexemes](https://ordia.toolforge.org/language/Q9083)<br/>❌ Missing support
 |sl|Latn|Slovenian|❌ [<1000 lexemes](https://ordia.toolforge.org/language/Q9063)<br/>❌ Missing support
 |ms|Latn|Malay|✅ No work necessary
