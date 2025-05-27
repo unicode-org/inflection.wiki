@@ -1,3 +1,9 @@
+# 2025-05-27
+
+* GSoC status
+* LFS
+* Tagging with 0.1 (refresh memory)
+
 # 2025-05-13
 
 * git LFS status (ICU discussion, what can we do on our end)
