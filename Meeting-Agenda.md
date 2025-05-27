@@ -1,6 +1,7 @@
 # 2025-05-27
 
 * GSoC status
+* UTW presentation abstract is submitted
 * LFS
 * Tagging with 0.1 (refresh memory)
 
