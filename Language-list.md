@@ -12,7 +12,7 @@ List is derived from [CLDR database](https://www.unicode.org/cldr/charts/47/supp
 |fr|Latn|French|🚜 0 test failures with version 20250430<br/>Some code changes are required.
 |pt|Latn|Portuguese|🚜 0 test failures with version 20250430<br/>Some code changes are required.
 |hi|Deva|Hindi|🚜 0 test failures with version 20250430<br/>Some code changes are required.
-|ar|Arab|Arabic (Modern Standard)|🚜 102 test failures with version 20250528
+|ar|Arab|Arabic (Modern Standard)|🚜 80 test failures with version 20250604
 |ru|Cyrl|Russian|🚜 0 test failures with version 20250430<br/>Some code changes are required.
 |de|Latn|German|🚜 0 test failures with version 20250430<br/>Some code changes are required.
 |ja|Jpan|Japanese|✅ No work necessary
