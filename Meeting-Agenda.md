@@ -2,6 +2,8 @@
 
 * GSoC status
 * 0.1 status (was legal gating last time)
+  * Temporarily remove failing Arabic and Hebrew tests to complete transition of all lexical dictionaries to Wikidata? Good progress, but more work is needed.
+  * Legal status of contribution to transition rest of lexical dictionaries to Wikidata.
 
 # 2025-05-27
 
