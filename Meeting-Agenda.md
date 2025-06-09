@@ -1,3 +1,7 @@
+# 2025-06-10
+
+* GSoC status
+
 # 2025-05-27
 
 * GSoC status
