@@ -1,6 +1,7 @@
 # 2025-06-10
 
 * GSoC status
+* 0.1 status (was legal gating last time)
 
 # 2025-05-27
 
