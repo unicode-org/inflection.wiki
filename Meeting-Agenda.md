@@ -1,3 +1,7 @@
+# 2025-06-24
+
+Meeting cancelled
+
 # 2025-06-10
 
 * GSoC status
