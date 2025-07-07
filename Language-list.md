@@ -9,20 +9,20 @@ List is derived from [CLDR database](https://www.unicode.org/cldr/charts/47/supp
 |en|Latn|English| ✅ Transitioned to Wikidata
 |zh|Hans|Chinese (Simplified, Mandarin)|✅ No work necessary
 |es|Latn|Spanish|✅ Transitioned to Wikidata
-|fr|Latn|French|🚜 0 test failures with version 20250430<br/>Some code changes are required.
-|pt|Latn|Portuguese|🚜 0 test failures with version 20250430<br/>Some code changes are required.
+|fr|Latn|French|🚜 0 test failures with version 20250702<br/>Some code changes are required.
+|pt|Latn|Portuguese|🚜 0 test failures with version 20250625<br/>Some code changes are required.
 |hi|Deva|Hindi|🚜 0 test failures with version 20250430<br/>Some code changes are required.
-|ar|Arab|Arabic (Modern Standard)|🚜 40 test failures with version 20250625
-|ru|Cyrl|Russian|🚜 0 test failures with version 20250430<br/>Some code changes are required.
-|de|Latn|German|🚜 0 test failures with version 20250430<br/>Some code changes are required.
+|ar|Arab|Arabic (Modern Standard)|🚜 32 test failures with version 20250702
+|ru|Cyrl|Russian|🚜 0 test failures with version 20250625<br/>Some code changes are required.
+|de|Latn|German|🚜 0 test failures with version 20250625<br/>Some code changes are required.
 |ja|Jpan|Japanese|✅ No work necessary
-|it|Latn|Italian|🚜 0 test failures with version 20250423<br/>Some code changes are required.
+|it|Latn|Italian|🚜 0 test failures with version 20250625<br/>Some code changes are required.
 |id|Latn|Indonesian|✅ No work necessary
 |vi|Latn|Vietnamese|✅ No work necessary
 |pl|Latn|Polish|⚠️ [>1000 lexemes](https://ordia.toolforge.org/language/Q809)<br/>❌ Missing support
 |ko|Kore|Korean|🚜 Wikidata is mergeable<br/>🚜 [Needs to derive sound properties](https://github.com/unicode-org/inflection/issues/113)
 |tr|Latn|Turkish|🚜 Wikidata is mergeable<br/>🚜 [Needs to derive sound properties](https://github.com/unicode-org/inflection/issues/113)
-|nl|Latn|Dutch|🚜 0 test failures with version 20250514<br/>Some code changes are required.
+|nl|Latn|Dutch|🚜 0 test failures with version 20250625<br/>Some code changes are required.
 |zh|Hant|Chinese (Traditional, Mandarin)|✅ No work necessary
 |sv|Latn|Swedish|✅ Transitioned to Wikidata
 |ro|Latn|Romanian|❌ [<1000 lexemes](https://ordia.toolforge.org/language/Q7913)<br/>❌ Missing support
@@ -30,7 +30,7 @@ List is derived from [CLDR database](https://www.unicode.org/cldr/charts/47/supp
 |th|Thai|Thai|✅ No work necessary
 |cs|Latn|Czech|✅ [>10000 lexemes](https://ordia.toolforge.org/language/Q9056)<br/>❌ Missing support
 |hu|Latn|Hungarian|❌ [<1000 lexemes](https://ordia.toolforge.org/language/Q9067)<br/>❌ Missing support
-|no|Latn|Norwegian (Bokmål)|🚜 0 test failures with version 20250507<br/>Some code changes are required.
+|no|Latn|Norwegian (Bokmål)|🚜 0 test failures with version 20250625<br/>Some code changes are required.
 |el|Grek|Greek|✅ [>10000 lexemes](https://ordia.toolforge.org/language/Q36510)<br/>❌ Missing support
 |fi|Latn|Finnish|⚠️ [>1000 lexemes](https://ordia.toolforge.org/language/Q1412)<br/>❌ Missing support
 |da|Latn|Danish|✅ Transitioned to Wikidata
@@ -38,7 +38,7 @@ List is derived from [CLDR database](https://www.unicode.org/cldr/charts/47/supp
 |uk|Cyrl|Ukrainian|✅ [>10000 lexemes](https://ordia.toolforge.org/language/Q8798)<br/>❌ Missing support
 |bg|Cyrl|Bulgarian|❌ [<1000 lexemes](https://ordia.toolforge.org/language/Q7918)<br/>❌ Missing support
 |hr|Latn|Croatian|❌ [<1000 lexemes](https://ordia.toolforge.org/language/Q6654)<br/>❌ Missing support
-|iw|Hebr|Hebrew|🚜 2 test failures with version 20250618
+|iw|Hebr|Hebrew|🚜 2 test failures with version 20250702
 |lt|Latn|Lithuanian|❌ [<1000 lexemes](https://ordia.toolforge.org/language/Q9083)<br/>❌ Missing support
 |sl|Latn|Slovenian|❌ [<1000 lexemes](https://ordia.toolforge.org/language/Q9063)<br/>❌ Missing support
 |ms|Latn|Malay|✅ No work necessary
