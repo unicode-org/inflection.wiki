@@ -1,3 +1,11 @@
+# 2025-07-08
+
+* GSoC status (and survey on/after July 14th)
+* Progress on 0.1 update
+* Arabic/Hebrew update after new Wikidata drop
+* Doxygen update
+* UTW topic discussion
+
 # 2025-06-24
 
 Meeting cancelled
