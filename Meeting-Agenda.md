@@ -1,6 +1,7 @@
 # 2025-07-22
 
 * Permanent meeting time 9am?
+* Any [PRs](https://github.com/unicode-org/inflection/pulls) to unblock?
 * GSoC status
 * Progress on 0.1 update
 * UTW topic discussion, George has proposed [the outline](https://docs.google.com/document/d/1THpixMp9lwV7YAb83QVlK6UHigtINI6dVU7464uCtyk/edit?usp=sharing)
