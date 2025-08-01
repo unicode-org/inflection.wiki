@@ -13,6 +13,8 @@ This is the data quantity of lexemes from Wikidata on July 30, 2025
 |❌|<1000 lexemes
 |N/A|Not applicable or not needed
 
+### Languages
+
 |Code|Script code|Description|Data Quantity|Supported
 | :-----:|:-----------------:|:-------------:|:-------------:|:-------------:|
 |en|Latn|English|[✅](https://ordia.toolforge.org/language/Q1860)|✅
