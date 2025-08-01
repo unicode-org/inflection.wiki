@@ -11,6 +11,7 @@ This is the data quantity of lexemes from Wikidata on July 30, 2025
 |✅|>10000 lexemes
 |⚠️|>1000 lexemes
 |❌|<1000 lexemes
+|N/A|Not applicable or not needed
 
 |Code|Script code|Description|Data Quantity|Supported
 | :-----:|:-----------------:|:-------------:|:-------------:|:-------------:|
