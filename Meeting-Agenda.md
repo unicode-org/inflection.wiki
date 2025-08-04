@@ -1,3 +1,12 @@
+# 2025-08-05
+
+* Handle CI state before releasing 0.1
+  * Most of the data/code is in
+  * Memory leak in Linux CI is being triggered
+* GSoC updates/unblocking
+* Any [PRs](https://github.com/unicode-org/inflection/pulls) to unblock?
+* Any [issues](https://github.com/unicode-org/inflection/issues) to discuss?
+
 # 2025-07-22
 
 * Permanent meeting time 9am?
