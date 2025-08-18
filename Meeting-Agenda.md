@@ -1,3 +1,17 @@
+# 2025-08-19
+
+* Released v0.1
+  * Waiting for tutorial for Unicode blog post
+* GSoC updates
+  * Binary releases for MacOS/Linux done, Windows build research in progress
+  * Presentations to be done (email sent to mentors and mentees)
+* Unicode approved our talk, by Wednesday, August 27
+  * Respond and confirm acceptance of your slot
+  * Complete your [Speaker & Appearance Release Form](https://forms.gle/mKHoLqKo2GGr3ABi8).
+  * Send a photo to include on the event website to [UTW2025@unicode.org](mailto:UTW2025@unicode.org).
+* Any [PRs](https://github.com/unicode-org/inflection/pulls) to unblock?
+* Any [issues](https://github.com/unicode-org/inflection/issues) to discuss?
+
 # 2025-08-05
 
 * Handle CI state before releasing 0.1
