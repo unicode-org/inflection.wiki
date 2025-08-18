@@ -4,7 +4,7 @@
   * Waiting for tutorial for Unicode blog post
 * GSoC updates
   * Binary releases for MacOS/Linux done, Windows build research in progress
-  * Malayalam pull request passes its tests. Pull request review comments need to be addressed.
+  * [Malayalam pull request](https://github.com/unicode-org/inflection/pull/138) passes its tests. A few more changes are needed.
   * Presentations to be done (email sent to mentors and mentees)
 * Unicode approved our talk, by Wednesday, August 27
   * Respond and confirm acceptance of your slot
