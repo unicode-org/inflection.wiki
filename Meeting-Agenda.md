@@ -1,17 +1,20 @@
-# 2025-08-19
+# 2025-09-02
 
 * Released v0.1
   * Waiting for tutorial for Unicode blog post
 * GSoC updates
   * Binary releases for MacOS/Linux done, Windows build research in progress
-  * [Malayalam pull request](https://github.com/unicode-org/inflection/pull/138) passes its tests. A few more changes are needed.
+  * [Malayalam pull request](https://github.com/unicode-org/inflection/pull/138) landed, follow up PR created.
   * Presentations to be done (email sent to mentors and mentees)
 * Unicode approved our talk, by Wednesday, August 27
-  * Respond and confirm acceptance of your slot
-  * Complete your [Speaker & Appearance Release Form](https://forms.gle/mKHoLqKo2GGr3ABi8).
-  * Send a photo to include on the event website to [UTW2025@unicode.org](mailto:UTW2025@unicode.org).
+  * George and Nebojša accepted
+  * The working title is "Grammatical Agreement with Unicode Inflection"
 * Any [PRs](https://github.com/unicode-org/inflection/pulls) to unblock?
 * Any [issues](https://github.com/unicode-org/inflection/issues) to discuss?
+
+# 2025-08-19
+
+No meeting, most attendees were no-show
 
 # 2025-08-05
 
