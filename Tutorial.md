@@ -210,6 +210,8 @@ int main(const int argc, const char* const argv[])
 }
 ```
 
+The equivalent C API can be found in [inflection/dialog/CommonConceptFactory.h](https://unicode-org.github.io/inflection/CommonConceptFactory_8h_source.html).
+
 ## Pronouns
 
 While there are several ways to model a pronoun, it's common to inflect an existing pronoun by only modifying the gender. In these scenarios, you can use a PronounConcept. A PronounConcept is meant to model personal and reflexive pronouns. It is not meant to model interrogative pronouns nor non-personal pronouns. 
