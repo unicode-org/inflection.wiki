@@ -148,6 +148,7 @@ Representing a quantity can be difficult.
 #include <inflection/dialog/CommonConceptFactory.hpp>
 #include <inflection/dialog/InflectableStringConcept.hpp>
 #include <inflection/dialog/LocalizedCommonConceptFactoryProvider.hpp>
+#include <inflection/dialog/NumberConcept.hpp>
 #include <inflection/dialog/SemanticFeatureModel.hpp>
 #include <inflection/dialog/SpeakableString.hpp>
 #include <unicode/unistr.h>
