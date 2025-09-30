@@ -1,3 +1,9 @@
+# 2025-09-30
+
+* Unicode blog is ready for release (Monday meeting approval)
+* Discuss the presentation
+* Preposition support and forward looking plans
+
 # 2025-09-02
 
 * Released v0.1
