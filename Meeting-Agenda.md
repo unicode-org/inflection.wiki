@@ -1,3 +1,7 @@
+# 2025-10-14
+
+* Going over [UTW slides](https://docs.google.com/presentation/d/1RGL7WDXdk6DmOd_cdiUutMopCLzLsOkTDyZOidlFBRE/edit)
+
 # 2025-09-30
 
 * Unicode blog is ready for release (Monday meeting approval)
