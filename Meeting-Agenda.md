@@ -1,3 +1,7 @@
+# 2925-10-28
+
+Meeting is canceled.
+
 # 2025-10-14
 
 * Going over [UTW slides](https://docs.google.com/presentation/d/1RGL7WDXdk6DmOd_cdiUutMopCLzLsOkTDyZOidlFBRE/edit)
