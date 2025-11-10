@@ -13,7 +13,7 @@ These additional resources may be helpful background information to reference fo
 ## Inflecting a Word, and Getting the Grammemes of a Word
 To change a word from one form to another, you have to modify the grammemes of the word. This is typically done by adding constraints. This is how you inflect a word. Below is an example of how to this.
 
-```
+```cpp
 #include <inflection/dialog/CommonConceptFactory.hpp>
 #include <inflection/dialog/InflectableStringConcept.hpp>
 #include <inflection/dialog/LocalizedCommonConceptFactoryProvider.hpp>
@@ -94,7 +94,7 @@ The equivalent C API can be found in [inflection/dialog/InflectableStringConcept
 
 There are times when word inflection needs to be customized or disambiguated. In these scenarios, you should use a SemanticConcept. This is how you customize word inflection. Consider externalizing such data into a separate file that can be translated by the localizers. This will ensure that they can fix and update any relevant words.
 
-```
+```cpp
 #include <inflection/dialog/CommonConceptFactory.hpp>
 #include <inflection/dialog/LocalizedCommonConceptFactoryProvider.hpp>
 #include <inflection/dialog/SemanticConcept.hpp>
@@ -144,7 +144,7 @@ There is no equivalent C API of SemanticConcept at this time.
 
 Representing a quantity can be difficult.
 
-```
+```cpp
 #include <inflection/dialog/CommonConceptFactory.hpp>
 #include <inflection/dialog/InflectableStringConcept.hpp>
 #include <inflection/dialog/LocalizedCommonConceptFactoryProvider.hpp>
@@ -217,7 +217,7 @@ The equivalent C API can be found in [inflection/dialog/CommonConceptFactory.h](
 
 While there are several ways to model a pronoun, it's common to inflect an existing pronoun by only modifying the gender. In these scenarios, you can use a PronounConcept. A PronounConcept is meant to model personal and reflexive pronouns. It is not meant to model interrogative pronouns nor non-personal pronouns. 
 
-```
+```cpp
 #include <inflection/dialog/CommonConceptFactory.hpp>
 #include <inflection/dialog/LocalizedCommonConceptFactoryProvider.hpp>
 #include <inflection/dialog/PronounConcept.hpp>
@@ -270,7 +270,7 @@ The equivalent C API can be found in [inflection/dialog/PronounConcept.h](https:
 
 A SemanticConceptList is very flexible. It allows you to update various parts of a list. The common usage of a SemanticConceptList is to use it in an "and" or "conjunction" list, which is context sensitive for some languages. The SemanticConceptList provides the ability to change other parts of a list as necessary. Below is a common example:
 
-```
+```cpp
 #include <inflection/dialog/CommonConceptFactory.hpp>
 #include <inflection/dialog/InflectableStringConcept.hpp>
 #include <inflection/dialog/LocalizedCommonConceptFactoryProvider.hpp>
