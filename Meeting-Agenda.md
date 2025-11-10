@@ -1,6 +1,10 @@
+# 2925-11-11
+
+Go over the UTW [deck](https://docs.google.com/presentation/d/1RGL7WDXdk6DmOd_cdiUutMopCLzLsOkTDyZOidlFBRE/edit?usp=sharing)
+
 # 2925-10-28
 
-Meeting is canceled.
+Meeting canceled.
 
 # 2025-10-14
 
