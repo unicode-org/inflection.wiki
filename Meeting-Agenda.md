@@ -1,8 +1,12 @@
-# 2925-11-11
+# 2025-11-25
+
+Meeting canceled. Thanksgiving week in US.
+
+# 2025-11-11
 
 Go over the UTW [deck](https://docs.google.com/presentation/d/1RGL7WDXdk6DmOd_cdiUutMopCLzLsOkTDyZOidlFBRE/edit?usp=sharing)
 
-# 2925-10-28
+# 2025-10-28
 
 Meeting canceled.
 
