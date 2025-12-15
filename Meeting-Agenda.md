@@ -1,3 +1,7 @@
+# 2025-12-15
+
+* [Inflection-179](https://github.com/unicode-org/inflection/pull/180): Update ICU dependency and Wikidata processing
+
 # 2025-11-25
 
 Meeting canceled. Thanksgiving week in US.
