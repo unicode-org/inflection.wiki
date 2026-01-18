@@ -1,3 +1,14 @@
+# 2026-1-20
+
+* Google Summer of Code
+* MF2 integration issues.
+   * [Support quantify in icu::message2](https://github.com/unicode-org/inflection/issues/183)
+   * [Support text transformations in icu::message2](https://github.com/unicode-org/inflection/issues/184)
+   * [Support lists in icu::message2](https://github.com/unicode-org/inflection/issues/185)
+   * [Support the print and speak lines from SpeakableString in icu::message2](https://github.com/unicode-org/inflection/issues/186)
+   * [Support SemanticConcept in icu::message2 for custom vocabulary](https://github.com/unicode-org/inflection/issues/187)
+   * [Support PronounConcept in icu::message2](https://github.com/unicode-org/inflection/issues/188)
+
 # 2025-12-15
 
 * [Inflection-179](https://github.com/unicode-org/inflection/pull/180): Update ICU dependency and Wikidata processing
