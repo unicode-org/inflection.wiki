@@ -67,7 +67,7 @@ This is the data quantity of lexemes from Wikidata on July 30, 2025
 |gu|Gujr|Gujarati|[❌](https://ordia.toolforge.org/language/Q5137)|❌
 |is|Latn|Icelandic|[❌](https://ordia.toolforge.org/language/Q294)|❌
 |kn|Knda|Kannada|[❌](https://ordia.toolforge.org/language/Q33673)|❌
-|ml|Mlym|Malayalam|[✅](https://ordia.toolforge.org/language/Q36236)|❌
+|ml|Mlym|Malayalam|[✅](https://ordia.toolforge.org/language/Q36236)|✅
 |sr|Cyrl|Serbian (Cyrillic)|[❌](https://ordia.toolforge.org/language/Q9299)|✅
 |pa|Guru|Punjabi|[⚠️](https://ordia.toolforge.org/language/Q58635)|❌
 |or|Orya|Odia|[❌](https://ordia.toolforge.org/language/Q33810)|❌
