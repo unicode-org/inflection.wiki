@@ -23,7 +23,7 @@ This is the data quantity of lexemes from Wikidata on July 30, 2025
 |fr|Latn|French|[✅](https://ordia.toolforge.org/language/Q150)|✅
 |pt|Latn|Portuguese|[⚠️](https://ordia.toolforge.org/language/Q5146)|✅
 |hi|Deva|Hindi|[⚠️](https://ordia.toolforge.org/language/Q11051)|✅
-|ar|Arab|Arabic (Modern Standard)|[⚠️](https://ordia.toolforge.org/language/Q13955)|✅
+|ar|Arab|Arabic (Modern Standard)|[✅](https://ordia.toolforge.org/language/Q13955)|✅
 |ru|Cyrl|Russian|[✅](https://ordia.toolforge.org/language/Q7737)|✅
 |de|Latn|German|[✅](https://ordia.toolforge.org/language/Q188)|✅
 |ja|Jpan|Japanese|N/A|✅
