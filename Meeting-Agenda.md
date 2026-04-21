@@ -1,3 +1,7 @@
+# 2026-04-21
+
+Meeting canceled.
+
 # 2026-1-20
 
 * Google Summer of Code
