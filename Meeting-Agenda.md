@@ -1,3 +1,13 @@
+# 2026-06-19
+
+* Memory alignment issue
+   * Also see [ICU4X solution](https://github.com/unicode-org/icu4x/blob/main/utils/zerovec/design_doc.md#comparison-to-rkyv)
+   * Memcpy also solves the problem with minimal to none performance issues
+* Exception handling - should we add non-exception factory methods that return StatusOr.
+   * Another option is to have non-exception wrappers somewhere
+   * C API is too restrictive for modern development
+* New code donation status
+
 # 2026-04-21
 
 Meeting canceled.
