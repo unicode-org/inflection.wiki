@@ -1,4 +1,11 @@
-# 2026-06-19
+# 2026-06-16
+
+* Marisa trie is flagged as non-secure in some use cases
+* Handling use case of "turn on Pershing street", "skreni na ulicu Persing" - assume that proper name is already in correct form, how to get to the "street", "ulicu"...
+* How to handle city names, e.g. Vatican city
+* Any other updates
+
+# 2026-05-19
 
 * Memory alignment issue
    * Also see [ICU4X solution](https://github.com/unicode-org/icu4x/blob/main/utils/zerovec/design_doc.md#comparison-to-rkyv)
