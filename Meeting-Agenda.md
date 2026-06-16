@@ -1,3 +1,7 @@
+# Next
+
+* Design custom dictionary & non-wikidata imports
+
 # 2026-06-16
 
 * Marisa trie is flagged as non-secure in some use cases
