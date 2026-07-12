@@ -5,7 +5,7 @@ Our end goal is to cover all the languages, but if you are looking for a priorit
 List is derived from [CLDR database](https://www.unicode.org/cldr/charts/47/supplemental/locale_coverage.html) and refers to languages marked as modern in column "Target level".
 
 ### Data Quantity Key
-This is the data quantity of lexemes from Wikidata on July 30, 2025
+This is the data quantity of lexemes from Wikidata on July 30, 2025.
 The language support is as of July 12, 2026 (not released yet).
 |Symbol|Description
 | :-----:|:-----------------:|
