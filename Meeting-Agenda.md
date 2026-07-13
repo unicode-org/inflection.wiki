@@ -1,6 +1,21 @@
 # Next
 
 * Design custom dictionary & non-wikidata imports
+* Summary of [recent changes](https://github.com/unicode-org/inflection/commit/c9f791f89088ea8f31e2a304d5e9a90dc222a3f6).
+* Inflection 0.2
+  * When? It depends on next ICU/CLDR release for no test warnings.
+  * Plan to fix FIXME and TODO issues? Majority of FIXME issues are Wikidata related.
+  * What changes should be included?
+  * Platform and package support?
+  * Get [MF2](https://github.com/unicode-org/message-format-wg) feedback?
+* Inflection 1.0
+  * What are the conditions for this release?
+  * Is the API surface complete? Should it be stable/frozen at this version?
+  * Is MF2 support sufficient?
+  * Is the current data coverage sufficient to use?
+    * units, month names, day names
+    * other words?
+* [ICU-23453](https://unicode-org.atlassian.net/browse/ICU-23453) ICU does not have comprehensive GrammaticalCase values
 
 # 2026-06-16
 
