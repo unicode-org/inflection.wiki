@@ -15,6 +15,7 @@
   * Is the current data coverage sufficient to use?
     * units, month names, day names
     * other words?
+* Share release plans and functionality with ICU and CLDR committees?
 * [ICU-23453](https://unicode-org.atlassian.net/browse/ICU-23453) ICU does not have comprehensive GrammaticalCase values
 
 # 2026-06-16
