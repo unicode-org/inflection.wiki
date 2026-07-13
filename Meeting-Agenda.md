@@ -12,6 +12,7 @@
   * What are the conditions for this release?
   * Is the API surface complete? Should it be stable/frozen at this version?
   * Is MF2 support sufficient?
+  * Language coverage?
   * Is the current data coverage sufficient to use?
     * units, month names, day names
     * other words?
