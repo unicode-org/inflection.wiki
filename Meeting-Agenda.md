@@ -1,6 +1,7 @@
 # 2026-08-18
 
 * Design custom dictionary & non-wikidata imports
+* Filtering out redundancy of lexical dictionaries (e.g. phrases and compound words).
 * Reformat codebase with clang-format to avoid formatting diffs in the future?
   * Add CI/format on merge?
 * Inflection 0.3 release (once ICU 79 is out) - decided
