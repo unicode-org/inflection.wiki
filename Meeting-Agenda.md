@@ -1,4 +1,12 @@
-# Next
+# 2026-08-18
+
+* Design custom dictionary & non-wikidata imports
+* Reformat codebase with clang-format to avoid formatting diffs in the future?
+  * Add CI/format on merge?
+* Inflection 0.3 release (once ICU 79 is out) - decided
+* Pending PRs
+
+# 2026-07-21
 
 * Design custom dictionary & non-wikidata imports
 * Summary of [recent changes](https://github.com/unicode-org/inflection/commit/c9f791f89088ea8f31e2a304d5e9a90dc222a3f6).
