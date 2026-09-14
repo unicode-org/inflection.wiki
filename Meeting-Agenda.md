@@ -1,3 +1,7 @@
+# 2026-09-15
+
+* Discuss lexicon format based on [research doc](https://docs.google.com/document/d/1xeKiSIWAwFBDhaLs3MOYyj05xmWGa3Q4fIVgtPcq9Oc/edit?usp=sharing&resourcekey=0-DmUnyMd6ei5nLWfnVDVXcQ)
+
 # 2026-08-18
 
 * Design custom dictionary & non-wikidata imports
