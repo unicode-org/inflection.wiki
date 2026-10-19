@@ -3,6 +3,7 @@
 * Discuss recent PRs
    * ICU upgrade
    * Multi dictionary support, including DMLex integration
+   * Release 0.3 soon after ICU is upgraded.
    * Maybe the rest
 
 # 2026-09-15
