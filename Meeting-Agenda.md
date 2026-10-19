@@ -1,3 +1,10 @@
+# 2026-10-20
+
+* Discuss recent PRs
+   * ICU upgrade
+   * Multi dictionary support, including DMLex integration
+   * Maybe the rest
+
 # 2026-09-15
 
 * Discuss lexicon format based on [research doc](https://docs.google.com/document/d/1xeKiSIWAwFBDhaLs3MOYyj05xmWGa3Q4fIVgtPcq9Oc/edit?usp=sharing&resourcekey=0-DmUnyMd6ei5nLWfnVDVXcQ)
