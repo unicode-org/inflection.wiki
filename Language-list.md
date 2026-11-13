@@ -5,8 +5,8 @@ Our end goal is to cover all the languages, but if you are looking for a priorit
 List is derived from [CLDR database](https://www.unicode.org/cldr/charts/47/supplemental/locale_coverage.html) and refers to languages marked as modern in column "Target level".
 
 ### Data Quantity Key
-This is the data quantity of lexemes from Wikidata on July 30, 2025.
-The language support is as of July 12, 2026 (not released yet).
+This is the data quantity of lexemes from Wikidata on November 12, 2026.
+The language support is as of July 12, 2026.
 |Symbol|Description
 | :-----:|:-----------------:|
 |✅|>10000 lexemes
@@ -22,7 +22,7 @@ The language support is as of July 12, 2026 (not released yet).
 |zh|Hans|Chinese (Simplified, Mandarin)|N/A|✅
 |es|Latn|Spanish|[✅](https://ordia.toolforge.org/language/Q1321)|✅
 |fr|Latn|French|[✅](https://ordia.toolforge.org/language/Q150)|✅
-|pt|Latn|Portuguese|[⚠️](https://ordia.toolforge.org/language/Q5146)|✅
+|pt|Latn|Portuguese|[✅](https://ordia.toolforge.org/language/Q5146)|✅
 |hi|Deva|Hindi|[⚠️](https://ordia.toolforge.org/language/Q11051)|✅
 |ar|Arab|Arabic (Modern Standard)|[✅](https://ordia.toolforge.org/language/Q13955)|✅
 |ru|Cyrl|Russian|[✅](https://ordia.toolforge.org/language/Q7737)|✅
@@ -62,14 +62,14 @@ The language support is as of July 12, 2026 (not released yet).
 |lv|Latn|Latvian|[❌](https://ordia.toolforge.org/language/Q9078)|❌
 |et|Latn|Estonian|[✅](https://ordia.toolforge.org/language/Q9072)|❌
 |te|Telu|Telugu|[❌](https://ordia.toolforge.org/language/Q8097)|✅
-|ta|Taml|Tamil|[❌](https://ordia.toolforge.org/language/Q5885)|✅
+|ta|Taml|Tamil|[⚠️](https://ordia.toolforge.org/language/Q5885)|✅
 |mr|Deva|Marathi|[❌](https://ordia.toolforge.org/language/Q1571)|✅
 |fil|Latn|Filipino|[❌](https://ordia.toolforge.org/language/Q34057)|❌
 |gu|Gujr|Gujarati|[❌](https://ordia.toolforge.org/language/Q5137)|✅
 |is|Latn|Icelandic|[❌](https://ordia.toolforge.org/language/Q294)|✅
 |kn|Knda|Kannada|[❌](https://ordia.toolforge.org/language/Q33673)|✅
 |ml|Mlym|Malayalam|[✅](https://ordia.toolforge.org/language/Q36236)|✅
-|sr|Cyrl|Serbian (Cyrillic)|[❌](https://ordia.toolforge.org/language/Q9299)|✅
+|sr|Cyrl|Serbian (Cyrillic)|[⚠️](https://ordia.toolforge.org/language/Q9299)|✅
 |pa|Guru|Punjabi|[⚠️](https://ordia.toolforge.org/language/Q58635)|✅
 |or|Orya|Odia|[❌](https://ordia.toolforge.org/language/Q33810)|✅
 |my|Mymr|Burmese (Myanmar)|[❌](https://ordia.toolforge.org/language/Q9228)|❌
